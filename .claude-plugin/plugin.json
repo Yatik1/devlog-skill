@@ -1,0 +1,8 @@
+{
+  "name": "devlog",
+  "description": "A simple engineering log in Notion: tasks, bugs & fixes, confirmed learnings with quizzes, and projects.",
+  "version": "0.1.0",
+  "author": { "name": "Yatik1" },
+  "license": "MIT",
+  "keywords": ["notion", "journal", "learning", "quiz", "developer-log"]
+}

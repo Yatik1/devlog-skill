@@ -1,0 +1,11 @@
+{
+  "name": "devlog",
+  "owner": { "name": "Yatik1" },
+  "plugins": [
+    {
+      "name": "devlog",
+      "source": "./",
+      "description": "A simple engineering log in Notion: tasks, bugs & fixes, confirmed learnings with quizzes, and projects."
+    }
+  ]
+}
